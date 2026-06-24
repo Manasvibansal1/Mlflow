@@ -56,7 +56,7 @@ if __name__ == "__main__":
     alpha = float(sys.argv[1]) if len(sys.argv) > 1 else 0.5
 l1_ratio = float(sys.argv[2]) if len(sys.argv) > 2 else 0.5
 
-remote_server_uri = "https://dagshub.com/manasvibansal2007/MLflow.mlflow"
+remote_server_uri = "https://dagshub.com/manasvibansal2007/Machine_learningFlow.mlflow"
 mlflow.set_tracking_uri(remote_server_uri)
 
 with mlflow.start_run():
