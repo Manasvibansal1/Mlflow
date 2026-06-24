@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/manasvibansal/mlflow/mlruns/0/f2ebd8d81d214f66bfe9b6647b2b7bf9/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: f2ebd8d81d214f66bfe9b6647b2b7bf9
+run_name: dashing-jay-781
+run_uuid: f2ebd8d81d214f66bfe9b6647b2b7bf9
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1782283058818
+status: 1
+tags: []
+user_id: manasvibansal2007

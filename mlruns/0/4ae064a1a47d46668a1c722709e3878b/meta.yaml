@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/manasvibansal/mlflow/mlruns/0/4ae064a1a47d46668a1c722709e3878b/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 4ae064a1a47d46668a1c722709e3878b
+run_name: indecisive-crow-578
+run_uuid: 4ae064a1a47d46668a1c722709e3878b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1782282647739
+status: 1
+tags: []
+user_id: manasvibansal
