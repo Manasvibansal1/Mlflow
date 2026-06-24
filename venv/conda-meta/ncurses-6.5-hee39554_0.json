@@ -3531,7 +3531,7 @@
         "path_type": "hardlink",
         "sha256": "5528d563e532807c8e71f41d1bf21747838506cf64e1d1f4032be4dda2aaf80d",
         "size_in_bytes": 218832,
-        "sha256_in_prefix": "890f5c353e7a67de925e1283598315a105885bec72d8186e2bc5937437713674"
+        "sha256_in_prefix": "4099d7d4f05d7c16c0126f37d35ee2422b56f55bc5918ad48336007f893a0f0c"
       },
       {
         "_path": "lib/libncursesw.a",
@@ -3609,7 +3609,7 @@
         "path_type": "hardlink",
         "sha256": "b5306f45123755f3b3732e238e363e55e42014174367b1a12b2d3a80f98609de",
         "size_in_bytes": 239056,
-        "sha256_in_prefix": "f7863b46e036978feb36da33a926914488ee3ca24215e09e4238d294cc7399b8"
+        "sha256_in_prefix": "6310bfb997fbe43867db4f8f68f8fa793777feae3f6fe84ca46f446be6512600"
       },
       {
         "_path": "lib/libtinfow.a",
